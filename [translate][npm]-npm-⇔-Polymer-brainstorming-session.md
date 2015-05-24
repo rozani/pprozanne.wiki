@@ -15,7 +15,7 @@ lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lod
 * **해결은 패키지로 인식되고, Polymer 요소를 위해 이상적인 설치와 함께 작동한다.**
 * **네임스페이스 오염 우려** - scoped된 패키지가 이에 얼마나 도움이 될까?
 
-## 2. `browserDependency` denotation in package.json
+## 2. package.json에서 '브라우저 의존성'의 명시적 의미
 
 > Declaring stuff as being in node_modules and requiring post-install steps would cause a little more friction than we would like. browserDeps makes sense on this front. But, Laurie feels it might intro dep hell. Multiple nested packages? Do they reinstall stuff to top-level packages? How does this work? Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
 
