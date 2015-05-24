@@ -9,7 +9,8 @@ https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
 * Laurie와 Rob의 마지막 대화에서 npm 설정은 설치단계 후에 풀어보자고 제안했다. 현재의 생각? Isaac의 생각은 거기서부터 시작되었다.
 * 스코프는 왜 안되지? (Laurie는 스코프는 전혀 여기서 도움이 안 된다고 동의했다. 좋군!)
 종속성이 브라우저 컨텍스트에서 사용되는지, 서버 컨텍스트가 사용되는 패키지의 속성인지 여부는 패키지가 아닌 것에 달려있다.
-Whether a dependency is used in the browser context or server context is a property of the package it is used in, not of the package that is being depended on. Take lodash for example. We don't want to have a browser version of lodash and server version of lodash, we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
+lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lodash의 서버 버전을 가지는 것을 원하지 않는다.
+we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
 * **A resolver that is package aware and works with our ideal setup for Polymer elements**
 * **Namespace pollution concerns** - how much do scoped packages help with this?
 
