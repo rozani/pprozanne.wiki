@@ -10,9 +10,10 @@ https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
 * 스코프는 왜 안되지? (Laurie는 스코프는 전혀 여기서 도움이 안 된다고 동의했다. 좋군!)
 종속성이 브라우저 컨텍스트에서 사용되는지, 서버 컨텍스트가 사용되는 패키지의 속성인지 여부는 패키지가 아닌 것에 달려있다.
 lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lodash의 서버 버전을 가지는 것을 원하지 않는다.
-we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
-* **A resolver that is package aware and works with our ideal setup for Polymer elements**
-* **Namespace pollution concerns** - how much do scoped packages help with this?
+우리는 단지 lodash가 서버나 브라우저 컨텍스트(혹은 둘다)에서 사용될 경우에 지정하는 것을 원한다.
+우리는 브라우저의 종속성이나 범위가 이 모든 문제를 해결하지 못한다는 것을 알기에 또 다른 종속성 해결 알고리즘이 필요하다.
+* **해결은 패키지로 인식되고, Polymer 요소를 위해 이상적인 설치와 함께 작동한다.**
+* **네임스페이스 오염 우려** - scoped된 패키지가 이에 얼마나 도움이 될까?
 
 ## 2. `browserDependency` denotation in package.json
 
