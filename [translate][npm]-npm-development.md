@@ -1,14 +1,14 @@
-This page describes how to set up your environment for npm development.
+이 페이지에는 npm 개발환경 세팅을 위한 내용이 포함되어 있다.
 
-### Here's a way of getting started.
+### 시작하기
 
     git clone git://github.com/npm/npm.git
     cd npm
     make link
 
-The `npm` command will now point to your checked out working copy.
+npm 명령어는 이제 체크아웃한 작업 복사본을 가리킨다.
 
-### If this does not work for you, try this:
+### 만약 작동하지 않는다면, 이렇게 해라:
 ```sh
 git clone git://github.com/npm/npm.git
 cd npm
@@ -19,7 +19,7 @@ npm link # or sudo npm link
 /via [dscape][1]
 [1]: https://twitter.com/#!/dscape/status/155026526470021120
 
-### And for developing modules that npm depends on:
+### 그리고, npm에 종속되는 모듈 개발을 위해:
 
 ```
 19:22 dtrejo: how do you usually develop one of your own modules that npm depends on?                                                        
@@ -31,15 +31,15 @@ npm link # or sudo npm link
 19:28 isaacs: dtrejo: so i can require("foo") any of my things                                                                               
 ```
 
-### Easy way to set a boolean (e.g. npat=true)
-npat will be `true`:
+### boolean을 설정하는 쉬운 방법 (e.g. npat=true)
+npat은 true가 될것이다:
 
     npm install gss --npat 
 
-Alternatively
+다른방법은 다음과 같다.
     
     npm install gss --npat=true
     npm install gss --npat=false
 
-### Run the node debugger easily
+### 쉽게 node debugger를 작동하자.
     node debug $(which npm) install gss
