@@ -7,9 +7,9 @@ https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
 
 * **flat directory 구조 필요.** HTML import는 이미 알려진 패키지가 아니다. 각 패키지는 올바른 경로를 얻기 위해 규칙이 필요하다.
 * Laurie와 Rob의 마지막 대화에서 npm 설정은 설치단계 후에 풀어보자고 제안했다. 현재의 생각? Isaac의 생각은 거기서부터 시작되었다.
-* 
-
-  * Why not scopes? (Laurie agrees they don't help here at all as well. Good!) Whether a dependency is used in the browser context or server context is a property of the package it is used in, not of the package that is being depended on. Take lodash for example. We don't want to have a browser version of lodash and server version of lodash, we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
+* 스코프는 왜 안되지? (Laurie는 스코프는 전혀 여기서 도움이 안 된다고 동의했다. 좋군!)
+종속성이 브라우저 컨텍스트에서 사용되는지, 서버 컨텍스트가 사용되는 패키지의 속성인지 여부는 패키지가 아닌 것에 달려있다.
+Whether a dependency is used in the browser context or server context is a property of the package it is used in, not of the package that is being depended on. Take lodash for example. We don't want to have a browser version of lodash and server version of lodash, we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
 * **A resolver that is package aware and works with our ideal setup for Polymer elements**
 * **Namespace pollution concerns** - how much do scoped packages help with this?
 
