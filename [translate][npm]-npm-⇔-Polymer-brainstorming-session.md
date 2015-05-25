@@ -81,6 +81,6 @@ Polymer적인 측면에서 유저 기반의 추가적인 tool 오버헤드 도�
 
 > Mat: 배포하는 동안, npm은 dep X와 관련된 이슈가 있다고 말한다. Laurie는 그래서 npm은 허용가능 하다고 제안한다. 그들은 이러한 유형의 배포를 막지 않을 것이다.
 
-## 에코시스템과 황금 표준
+## 에코시스템과 gold standard
 
-One of the way they're trying to introduce restrict-ness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki. Laurie to send over examples of filters.
+이는 제한적으로 에코시스템을 소개하려는 방법 중 하나이다. 모듈에 대해 실행되는 테스트가 있다고 하자. 예를들어 윈도우 환경에서 설치한다고 하자. 어떤 특정 플랫폼에서 중단 될 것인지, 미리 알 수 있는 방법은 없다. ES6가 있다구? HTML을 import해서 작동할 수 있는가? 뭐가 되었든 프로그래밍 적으로 결정했다. Addy: 필터에 대한 예제? Registry2는 입력을 통해 모듈을 가질 수 있고, 예 또한 아니오를 리턴 할 수도 있는 모듈을 가지고 있다. 레지스트리의 어떤 하위 집합. Addy: 우리는 https://github.com/webcomponents/gold-standard/wiki 사이트를 통해 이를 쉽게 사용 할 수 있다. Laurie는 필터 예제등을 넘어 보낼 수 있다.
