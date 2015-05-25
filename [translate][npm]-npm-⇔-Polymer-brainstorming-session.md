@@ -41,16 +41,15 @@ lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lod
 Angular는 node_modules 디렉토리의 형제 레벨과 직렬화 되어 있는 평면 종속성 트리로 만들어지는 browser_module이라는 새로운 디렉토리를 제안했다. (Laurie가 예상하는 실제 동작) - 설명 : npm의 레지스트리 및 사이트 팀이 Laurie에게 보고한다.
 CLI team은 이 커뮤니티에 책임이 있다. 클라이언트 단이 npm을 통해 패키지를 처리할 수 있는 tool을 만들기위해, 우리는 파일 시스템 위에서 직렬화된 평면 종속성 트리가 필요하다. 현재의 node_modules 디렉토리의 경우에는 플랫하진 않지만 node.js 종속적인 트리구조의 직렬화된 표현법을 가지고 있기 때문에 이는 browser 종속적을 위한 스토리지에 적합하지 않다.
 
-### Other notes
+### 다른 노트
 
-What is the error condition story in npm@3? Error by default on incompatible packages?
+npm@3 에러는 뭐지? 호환되지 않는 패키지에서 기본적으로 발생하는 에러? 
 
-Even with full deduping in npm@3, peer dependencies could be used for dependencies like build and workflow tooling. Some machinery for ensuring browserDependencies and normal dependencies are in sync could cover use-cases like Template engines, where you have runtime and compiler dependency frustrations.
+심지어 npm@3의 전체적으로 중복을 제거하고 나서도, 각각의 종속성은 빌드나 workflow 도구 같은 의존성에 사용될 수 있다. 브라우저 종속성이나 정상적인 종속성을 보장할 몇 가지 장치는, 런타임이나 컴파일러에서 종속성에 좌절감을 느끼는 템플릿 엔진 같은 사례를 커버 할 수 있도록 동기화된다.
 
-> Laurie: full deduping in 3 is a good idea. Fixes Windows. Ability to fix anything else is accidental. Fixes flat deps until you have two modules that use conflicting versions in which case nests them. If you had a module requiring anything at a top level, it would break. If you like the idea of unrecoverable error conditions...you're in for a good time. We need dep resolution at a top-level that can solve this. 
+> Laurie: 3에서의 전체적으로 중복을 제거하는 것은 좋은 생각이다. 윈도우 수정. 이런 다른 문제를 해결하는 능력이 우연히 나타난다. 계속해서 버전 충돌이 나는 두 모듈을 가질때 까지 평면 deps를 수정하자. 만약 상위 레벨에서 무엇이든 필요로 하는 모듈이 있다면, 그건 분명 중단될 것이다. 또한 만약 복구 불가능한 오류 상태에 대한 아이디어를 좋아한다면, 유익한 시간일 것이다. 우리는 이 문제를 해결할 수 있는 상위 레벨의 dep 해법이 필요하다.
 
-> What about prompts? Laurie: dangerous to assume a user will be watching and interacting. Things have an optional web component dep getting installed in contexts w/o browser contexts and it could break them totally. Interactive prompts are not good for other contexts. Pre-historic problem of a dep n levels down. A better resolved at the top level has to look like a sensible default. V10 in at a symlink. want v1, refer to it specifically further down the tree. If it turns out 10 is fine for requiring things that need v1, then you dont need to change anything at the root. At least have a mechanism for achieving success.
-
+> 어떤 프롬프트? Laurie: 사용자가 보고, 상호작용 한다는 가정하의 위험성. 그들은 w/o 브라우저 context에서 설치된 선택적인 웹 구성요소 dep을 가지고 있다. 또한 이는 완전히 중단될 수도 있다. 대화형 프롬프트는 다른 context에 비해 썩 좋지 않다. N레벨 아래 dep의 원초적인 문제. 상위 레벨에서 해결되는 것은 더 감각적인 default처럼 보여야 한다. symlink의 V10. v1을 윈한다면 아래의 트리에서 자세히 참조하라. 만약 v1을 필요로하는 10이 괜찮은 것으로 밝혀지면, 당신은 root에 아무것도 변경할 필요가 없다. 최소한 성공을 위한 메커니즘 정도는 가지고 있다.
 
 
 ## 3. separate install flow for client side
