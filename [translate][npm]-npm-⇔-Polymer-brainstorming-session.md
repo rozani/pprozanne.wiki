@@ -77,10 +77,10 @@ Polymer적인 측면에서 유저 기반의 추가적인 tool 오버헤드 도�
 * Statements (open) about the narrow set of issues library authors care about is useful to npm. Helps us understand where we think we agree on that might not be the case.
 * Ideal is still solving problems in userland and npm potentially absorbs it if the solution is the right one.
 
-Publishing a thing that explicitly has a problem with X?
+명시적으로 X 문제가 있는 것을 배포하는 것? 
 
-> Mat: During publish, npm says that it has an issue with dep X. Laurie suggests npm is permissive, extremely so. They would likely never prevent publishing due to this type of restriction. 
+> Mat: 배포하는 동안, npm은 dep X와 관련된 이슈가 있다고 말한다. Laurie는 그래서 npm은 허용가능 하다고 제안한다. 그들은 이러한 유형의 배포를 막지 않을 것이다.
 
-## Ecosystems and gold standards
+## 에코시스템과 황금 표준
 
 One of the way they're trying to introduce restrict-ness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki. Laurie to send over examples of filters.
