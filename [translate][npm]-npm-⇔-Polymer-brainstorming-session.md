@@ -36,9 +36,10 @@ lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lod
 }
 ```
 
-### related
+### 관련 내용
 
-Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there (Laurie expects this is how it will work in practice) - clarification: npm's registry and site teams report to Laurie. CLI team responsible to community. In order for client-side build tools to be able to process packages fetched via npm, we need the flattened dependency tree to be serialized onto the file system. Since the current node_modules directory contains serialized representation of the node.js dependency tree which is not flat, it is not suitable for storage of the browser dependencies.
+Angular는 node_modules 디렉토리의 형제 레벨과 직렬화 되어 있는 평면 종속성 트리로 만들어지는 browser_module이라는 새로운 디렉토리를 제안했다. (Laurie가 예상하는 실제 동작) - 설명 : npm의 레지스트리 및 사이트 팀이 Laurie에게 보고한다.
+CLI team은 이 커뮤니티에 책임이 있다. 클라이언트 단이 npm을 통해 패키지를 처리할 수 있는 tool을 만들기위해, 우리는 파일 시스템 위에서 직렬화된 평면 종속성 트리가 필요하다. 현재의 node_modules 디렉토리의 경우에는 플랫하진 않지만 node.js 종속적인 트리구조의 직렬화된 표현법을 가지고 있기 때문에 이는 browser 종속적을 위한 스토리지에 적합하지 않다.
 
 ### Other notes
 
