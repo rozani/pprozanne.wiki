@@ -58,13 +58,15 @@ Polymer적인 측면에서 유저 기반의 추가적인 tool 오버헤드 도�
 
 > Laurie 또한 같은 페이지에 있다. 증산단계에서 만드는 것은 사용자적 측면에서 수행 가능하다. 현재의 위시리스트에는 사용자가 자신의 모듈을 배포가능 하고, 또한 여러 형식으로 만드는 것이 가능한 CDN-ified 제품이 존재한다. 이는 당신에게 매우 편리함을 제공한다. (Angular의 제안에서 비표준적인 기능에 대해 생각나게 한다.)
 
-## 4. separate browser-development lifecycle
 
-> Allow packages for frameworks like Angular or Ember to specify a transpilation, minification, or bundling steps (for example -- work would be necessary to figure out the correct set of hook points). Keep those points undefined and undocumented for a while so we have freedom to decide on which approach works the best in practice.
+## 4. 별도의 브라우저 개발 생명주기
 
-> Laurie: the existing infra for this today is probably sufficient. NPM is trying to avoid adding too many things that are configurable. Increases the bar for learning. Probably going to avoid adding new lifecycle points due to complexity. Better way would be to turn npm into an API so you can ignore the things you don't want.
+> 패키지에 transpilation, minification, 혹은 단계를 번들링 할 수 있는 Angular나 Ember같은 프레임워크를 적용하라. (예를들어 -- 작업에서 hook point의 정확한 세트를 발견하는 것이 필요할 것이다.) 우리는 가장 좋게 작업에 도달하기 위해 결정할 자유가 있기 때문에, 잠시나마 정의되지 않고, 문서화 되지 않은 points들을 유지하라. 
 
-## Notes
+> Laurie: 현재 기존에 존재하는 인프라정도면 충분할 것이다. npm은 너무 많은 요소들을 추가하는 것을 피하고자 한다. 학습을 위한 bar를 늘려라. 아마 너무 복잡해서 새로운 생명주기 포인트를 추가하는 것을 피하려고 하는 것이다. API로 npm을 전환하는 것이 더 좋은 방법일 것이다. 그러니  당신이 원하지 않는 일 정도는 무시할 수 있다.
+
+
+## 노트
 
 * 3 actually makes some UX improvements. We have a progress bar now! 2 was procedural but helps with the user woes of not knowing how long something is going to take. 
 * Also on the wish-list: from MS was the idea of at least some OS-sensitive install process. So, if you have binaries installing from Windows instead of downloading the packages and running compilation steps you just get the right binaries instantly. Run the VMs in the sky doing the work.
