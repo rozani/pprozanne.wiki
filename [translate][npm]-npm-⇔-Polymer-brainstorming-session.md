@@ -1,4 +1,4 @@
-작성자: Laurid, Addy, Mat Scales
+작성자: Laurie, Addy, Mat Scales
 
 아래 사이트 참고
 https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
