@@ -17,9 +17,9 @@ lodash를 예로 들어보자. 우리는 lodash의 브라우저 버전이나 lod
 
 ## 2. package.json에서 '브라우저 의존성'의 명시적 의미
 
-> Declaring stuff as being in node_modules and requiring post-install steps would cause a little more friction than we would like. browserDeps makes sense on this front. But, Laurie feels it might intro dep hell. Multiple nested packages? Do they reinstall stuff to top-level packages? How does this work? Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
+> node module로 선언하고, 설치 후 단계를 필요로 하는 일은 우리가 생각하는 것보다 더 많은 마찰을 일으킬 것이다. 여기에서 browserDeps는 전면에 의미가 있다. 그러나 Laurie는 아마 여기서 dep이라는 지옥을 맛보게 될지도 모른다. 여러겹으로 중첩된 패키지? 상위레벨 패키지에 어떻게 다시 설치하지? 이상적인 시나리오는 프로젝트 안에서 다른 종속적인 그래프들과 연결되지 않는  그래프이다.
 
-Polymer elements and Web Component packages tend to ship code that is only going to be used in the browser. This is similar to the use-case presented by Angular where they delineate two classes of code - one for the server-side and another for the client. We share the desire for `browserDependencies - a field of deps that could be installed flat with some level of user-facing warnings that avoid the resolution challenges developers face today.
+폴리머 요소와 웹 구성 패키지는 전용 브라우저에서 사용될 코드를 제공하는 경향이 있다. 서버 단과 클라이언트 단에 대한 두 클래스를 어디에 서술할지는 Angular에서 제시한 usecase와 유사하다. 여기에서 우리는 browser 종속성에 대한 욕망을 공유하게 된다.(어느 정도 수준에서 사용자가 직면한 경고들에 대해서는 설치 가능한 deps 분야)
 
 ```js
 {
