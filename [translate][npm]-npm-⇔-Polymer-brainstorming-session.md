@@ -49,14 +49,14 @@ npm@3 에러는 뭐지? 호환되지 않는 패키지에서 기본적으로 발�
 
 > Laurie: 3에서의 전체적으로 중복을 제거하는 것은 좋은 생각이다. 윈도우 수정. 이런 다른 문제를 해결하는 능력이 우연히 나타난다. 계속해서 버전 충돌이 나는 두 모듈을 가질때 까지 평면 deps를 수정하자. 만약 상위 레벨에서 무엇이든 필요로 하는 모듈이 있다면, 그건 분명 중단될 것이다. 또한 만약 복구 불가능한 오류 상태에 대한 아이디어를 좋아한다면, 유익한 시간일 것이다. 우리는 이 문제를 해결할 수 있는 상위 레벨의 dep 해법이 필요하다.
 
-> 어떤 프롬프트? Laurie: 사용자가 보고, 상호작용 한다는 가정하의 위험성. 그들은 w/o 브라우저 context에서 설치된 선택적인 웹 구성요소 dep을 가지고 있다. 또한 이는 완전히 중단될 수도 있다. 대화형 프롬프트는 다른 context에 비해 썩 좋지 않다. N레벨 아래 dep의 원초적인 문제. 상위 레벨에서 해결되는 것은 더 감각적인 default처럼 보여야 한다. symlink의 V10. v1을 윈한다면 아래의 트리에서 자세히 참조하라. 만약 v1을 필요로하는 10이 괜찮은 것으로 밝혀지면, 당신은 root에 아무것도 변경할 필요가 없다. 최소한 성공을 위한 메커니즘 정도는 가지고 있다.
+> 어떤 프롬프트? Laurie: 사용자가 보고, 상호작용 한다는 가정하의 위험성. 그들은 w/o 브라우저 context에서 설치된 선택적인 웹 구성요소 dep을 가지고 있다. 또한 이는 완전히 중단될 수도 있다. 대화형 프롬프트는 다른 context에 비해 썩 좋지 않다. N레벨 아래 dep의 원초적인 문제. 상위 레벨에서 해결되는 것은 더 감각적인 default처럼 보여야 한다. symlink의 V10. v1을 원한다면 아래의 트리에서 자세히 참조하라. 만약 v1을 필요로하는 10이 괜찮은 것으로 밝혀지면, 당신은 root에 아무것도 변경할 필요가 없다. 최소한 성공을 위한 메커니즘 정도는 가지고 있다.
 
 
-## 3. separate install flow for client side
+## 3. 클라이언트 단을 위해 분리된 설치방식
 
-In Polymer land, we're being conservative with our approach to ES6 (for now) to avoid introducing additional tooling overhead to our userbase. That said, we are generally interested in support for client-side modules having a separate workflow with its own semantics. We're interested in transpilation steps having first-class support in packages, but mandating browser modules be written in ES6 might make things tricky. Addy shares concern that Forrest had about freezing out legacy module users in the short-term.
+Polymer적인 측면에서 유저 기반의 추가적인 tool 오버헤드 도입을 막기 위한 (지금의)ES6에 대한 접근방식은 보수적이다. 즉, 우리는 일반적으로 자신의 의미를 가지며 별도의 workflow를 가진 클라이언트 단 모듈이 지원하는 것에 관심이 있다. 또한 우리는  패키지에 우선적인 지원을 하는 단계에 관심이 있으나 ES6로 작성된 브라우저 모듈을 의무화하는 것은 힘이 많이 드는 일일지도 모른다. Addy는 포레스트가 단기적인 레거시 모듈 사용자 동결한다는 내용에 대해 고민한다. 
 
-> Laurie is on the same page. Baking in a transpilation step can be done in userland. On the wish list for now is a CDN-ified product where you can publish your module and they will make it available in multiple formats. Use whichever is convenient to you. (This reminds me of the dialect feature in Angular's proposal).
+> Laurie 또한 같은 페이지에 있다. 증산단계에서 만드는 것은 사용자적 측면에서 수행 가능하다. 현재의 위시리스트에는 사용자가 자신의 모듈을 배포가능 하고, 또한 여러 형식으로 만드는 것이 가능한 CDN-ified 제품이 존재한다. 이는 당신에게 매우 편리함을 제공한다. (Angular의 제안에서 비표준적인 기능에 대해 생각나게 한다.)
 
 ## 4. separate browser-development lifecycle
 
