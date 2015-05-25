@@ -68,14 +68,14 @@ Polymer적인 측면에서 유저 기반의 추가적인 tool 오버헤드 도�
 
 ## 노트
 
-* 3 actually makes some UX improvements. We have a progress bar now! 2 was procedural but helps with the user woes of not knowing how long something is going to take. 
-* Also on the wish-list: from MS was the idea of at least some OS-sensitive install process. So, if you have binaries installing from Windows instead of downloading the packages and running compilation steps you just get the right binaries instantly. Run the VMs in the sky doing the work.
-* Current timeline for 3: felt like its 2 weeks out for a while. Ripped out the installer and changed it completely. Every edge-case is coming back because the installer doesn't know why it did that so we're reimplementing a lot. Maybe a month or two for a beta. 
-* 2 has issues around ember-cli and yeoman given these tools try to run npm in parallel with itself. 3 helps a lot there because it works out in advance what its going to do there and whether its going to be troublesome. Cache operations are a TODO but will be atomic. We think they'll get rid of 99% of the issues we see there. 3rd thing likely to do is turn npm into more of an API. This is at least 6 months away.
+* 실제로 3은 UX적으로 개선할 수 있게 만든다. 우리는 지금 프로그레스바를 가지고 있다. 2는 절차적이지만 얼마나 오래걸릴지에 대해 사용자가 모르는 것이 도움이 된다.
+* 또한 위시리스트에서: 최소한 일부 OS에 맞는 설치 프로세스라는 아이디어는 MS로 부터 시작되었다. 그래서, 만약 패키지를 다운로드하거나 실행하는 대신 윈도우에서 설치하는 바이너리를 가지고 있다면, 당신은 즉시 올바른 바이너리를 얻게 된다. 작업을 위해 VM을 실행하라.
+* 3에 대한 현재 타임라인: 잠깐의 시간이 2주처럼 느껴졌다. 설치프로그램과 거리를 두었고, 완전히 바뀌었다. 설치프로그램은 왜 우리가 재구현 하고 있는지 모르기 때문에 모든 극단적인 경우에 다시 돌아오고 있다. 아마 베타를 위해 한달이나 두달 정도?
+* 2는 ember-cli나 yeoman을 둘러싼 2가지 이슈를 가지고 있다. 이 두 tool들은 npm 자체로 병렬적으로 실행하고자 한다. 3은  어떤 귀찮은 일이 될지도 모르는 무엇을 할 지 사전에 작동하기 때문에 많은 도움이 된다. 캐싱 작업은 해야하는 일이지만 원자적일 수도 있다. 우리가 생각하기에 우리가 볼 수 있는 이슈의 99%정도는 그들이 제거할 수 있다고 생각한다. 해야할 3가지 일은 npm을 더 API로 바꾸는 일이다. 이는 최소한 6개월 정도 뒤의 일이다.
 * Icon assets: 
-* JSPM: useful and clear declaration of use-cases not approached by npm. Whenever someone creates things like this helps inspire. The custom resolvers in JSPM are pretty clever and hard to get right.
-* Statements (open) about the narrow set of issues library authors care about is useful to npm. Helps us understand where we think we agree on that might not be the case.
-* Ideal is still solving problems in userland and npm potentially absorbs it if the solution is the right one.
+* JSPM: npm에 의해 접근되지 않은 사용사례의 유용하고 명확한 선언. 어떤 사람이 언제든지 영감을 얻는 것처럼 일을 생성한다. JSPM의 커스텀 해결프로그램은 꽤나 영리하다.
+* 이슈의 narrow set에 대한 인용 등 저자가 신경쓰는 것은 유용한 npm에 대한 것이다. 우리가 생각하는 곳에 그 같은 케이스가  아닐 지도 모른다는 것에 대해 동의하는 것은 이해하는데 도움이 된다.
+* 만약 그 솔루션이 맞다면, 이상적인 것은 여전히 사용자 측면에서 문제를 해결하고, npm은 잠재적으로 그를 습수하는 것이다.
 
 명시적으로 X 문제가 있는 것을 배포하는 것? 
 
